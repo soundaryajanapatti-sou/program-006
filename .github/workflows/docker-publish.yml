@@ -24,7 +24,7 @@ jobs:
         id: meta
         uses: docker/metadata-action@v5
         with:
-          images: YOUR_DOCKER_USERNAME/program-006
+          images: soundaryajanapatti/program-006
 
       - name: Build and Push Docker image
         uses: docker/build-push-action@v6
